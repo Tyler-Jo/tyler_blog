@@ -1,0 +1,5 @@
+<article class="project-card">
+  <h3><a href="{{ project.url | relative_url }}">{{ project.title | escape }}</a></h3>
+  <p>{{ project.summary | escape }}</p>
+  <dl><dt>역할</dt><dd>{{ project.role | escape }}</dd><dt>결과</dt><dd>{{ project.result | escape }}</dd></dl>
+</article>

@@ -1,4 +1,8 @@
-title: Tyler’s Blog
+title: Tyler | AI 서비스 기획·개발
+collections:
+  projects:
+    output: true
+    permalink: /projects/:name/
 url: https://tyler-jo.github.io
 baseurl: /tyler_blog
 timezone: Asia/Seoul
@@ -9,5 +13,10 @@ defaults:
       type: posts
     values:
       layout: post
+  - scope:
+      path: ""
+      type: projects
+    values:
+      layout: project
 exclude:
   - README.md

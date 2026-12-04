@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<article>
+  <h1>{{ page.title | escape }}</h1>
+  <p class="intro">{{ page.summary | escape }}</p>
+  <dl><dt>역할</dt><dd>{{ page.role | escape }}</dd><dt>결과</dt><dd>{{ page.result | escape }}</dd></dl>
+  {{ content }}
+</article>
+<a href="{{ '/projects/' | relative_url }}">← 프로젝트 목록</a>

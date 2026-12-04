@@ -1,9 +1,9 @@
 ---
 layout: default
-title: 글 모음
+title: 노트
 permalink: /archive/
 ---
-<h1>글 모음<span>.</span></h1>
+<h1>노트<span>.</span></h1>
 {% assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
 {% for year in years %}
 <section><h2>{{ year.name }}</h2>

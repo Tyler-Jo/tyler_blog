@@ -43,3 +43,27 @@ img { max-width: 100%; }
   .post-row { flex-wrap: wrap; gap: .25rem; }
   .post-row time { width: 100%; }
 }
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: end;
+  gap: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--rule);
+}
+.hero h1 { margin: 0; font-size: clamp(3.5rem, 7vw, 5.5rem); line-height: 1.08; }
+.hero .intro { margin: 0; }
+.empty, .project-card {
+  padding: 1.25rem 1.5rem;
+  margin: .5rem 0;
+  background: #eeefe6;
+  border-left: 3px solid #63705c;
+}
+.project-card h3 { margin: 0; }
+dl { display: grid; grid-template-columns: auto 1fr; gap: .35rem 1rem; }
+dt { font-weight: 700; }
+dd { margin: 0; }
+@media (max-width: 38rem) {
+  .hero { grid-template-columns: 1fr; gap: 1rem; }
+  nav, .section-head { gap: .75rem; }
+}
