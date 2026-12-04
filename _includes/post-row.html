@@ -1,0 +1,4 @@
+<a class="post-row" href="{{ post.url | relative_url }}">
+  <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time>
+  <strong>{{ post.title | escape }}</strong><span aria-hidden="true">↗</span>
+</a>

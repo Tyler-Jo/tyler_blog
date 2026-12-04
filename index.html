@@ -1,0 +1,8 @@
+---
+layout: default
+---
+<h1>개발 노트<span>.</span></h1>
+<p class="intro">코드를 쓰며 마주친 문제와 프로젝트에서 배운 점을 기록합니다.</p>
+<section><div class="section-head"><h2>최근 글</h2><a href="{{ '/archive/' | relative_url }}">전체 보기 →</a></div>
+{% for post in site.posts limit:5 %}{% include post-row.html %}{% endfor %}
+</section>

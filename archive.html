@@ -1,0 +1,12 @@
+---
+layout: default
+title: 글 모음
+permalink: /archive/
+---
+<h1>글 모음<span>.</span></h1>
+{% assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+{% for year in years %}
+<section><h2>{{ year.name }}</h2>
+{% for post in year.items %}{% include post-row.html %}{% endfor %}
+</section>
+{% endfor %}

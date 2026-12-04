@@ -1,0 +1,13 @@
+title: Tyler’s Blog
+url: https://tyler-jo.github.io
+baseurl: /tyler_blog
+timezone: Asia/Seoul
+permalink: /posts/:title/
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+exclude:
+  - README.md
